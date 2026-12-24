@@ -3,161 +3,186 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Swift Cyber - Kakamega Town | Printing, KRA, eCitizen, Typing</title>
-<meta name="description" content="Swift Cyber in Kakamega Town. Printing, Photocopy, KRA Returns, eCitizen, HELB, Passport, Typing & Laminating. Call 0101 066 402">
+<title>Swift Cyber - Kakamega Town</title>
+<meta name="description" content="Printing, KRA, eCitizen, HELB, CV and passport photo services opposite Main Stage, Kakamega Town.">
+<meta property="og:title" content="Swift Cyber - Kakamega Town">
+<meta property="og:description" content="Printing, KRA, eCitizen, HELB, CVs and passport photos. Order on WhatsApp.">
+<meta property="og:type" content="website">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f4f6f8;color:#222}
-a{text-decoration:none}
-.top{background:#0b3d91;color:#fff;text-align:center;padding:8px;font-size:13px;font-weight:bold}
-header{background:#fff;padding:15px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:99;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-.logo{font-size:22px;font-weight:900;color:#0b3d91}
-.logo span{color:#ff6a00}
-.call-btn{background:#0b3d91;color:#fff;padding:10px 16px;border-radius:25px;font-weight:bold;font-size:14px}
-.hero{background:linear-gradient(135deg,#0b3d91,#0066ff);color:#fff;padding:32px 18px;text-align:center}
-.hero h1{font-size:30px;line-height:1.2}
-.hero h1 span{color:#ffd700}
-.hero p{margin:14px 0 20px;opacity:.95;line-height:1.5}
-.hero-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.btn-wa{background:#25D366;color:#fff;padding:13px 20px;border-radius:30px;font-weight:bold}
-.btn-call{background:#fff;color:#0b3d91;padding:13px 20px;border-radius:30px;font-weight:bold}
-.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-.badges span{background:rgba(255,255,255,.2);padding:6px 12px;border-radius:20px;font-size:12px;font-weight:bold}
-.wrap{padding:16px;max-width:900px;margin:auto}
-h2{font-size:22px;margin:8px 0 4px;color:#0b3d91}
-.sub{color:#666;margin-bottom:14px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.07)}
-.card img{width:100%;height:130px;object-fit:cover;display:block}
-.card-body{padding:12px}
-.card-body h3{font-size:16px}
-.card-body p{font-size:13px;color:#666;margin:6px 0 10px;line-height:1.4}
-.price{color:#ff6a00;font-weight:900;font-size:16px}
-.order{display:block;text-align:center;background:#25D366;color:#fff;padding:10px;border-radius:8px;font-weight:bold;margin-top:10px;font-size:14px}
-.price-box{background:#fff;border-radius:14px;padding:16px;margin-top:18px}
-.price-box table{width:100%;border-collapse:collapse;font-size:14px}
-.price-box td{padding:10px 0;border-bottom:1px solid #eee}
-.price-box td:last-child{font-weight:bold;text-align:right;color:#0b3d91}
-.why{background:#0b3d91;color:#fff;border-radius:14px;padding:18px;margin-top:18px}
-.why h2{color:#fff}
-.why ul{list-style:none;margin-top:10px;line-height:1.9;font-size:14px}
-.hours{background:#fff;border-radius:14px;padding:16px;margin-top:16px;line-height:1.7;font-size:14px}
-.visit{background:#fff;border-radius:14px;padding:16px;margin-top:16px;text-align:center}
-.visit a{display:inline-block;background:#0b3d91;color:#fff;padding:12px 20px;border-radius:30px;font-weight:bold;margin-top:10px}
-footer{background:#111;color:#aaa;text-align:center;padding:20px 14px;font-size:13px;line-height:1.7;margin-top:18px}
-footer a{color:#fff;font-weight:bold}
-.sticky{position:fixed;bottom:14px;left:14px;right:14px;background:#25D366;color:#fff;text-align:center;padding:15px;border-radius:30px;font-weight:900;font-size:16px;box-shadow:0 6px 20px rgba(0,0,0,.3);z-index:100}
-@media(max-width:480px){.grid{grid-template-columns:1fr}.hero h1{font-size:26px}}
+body{background:#f0f4ff;color:#333}
+header{background:#0b3d91;color:#fff;padding:30px 15px;text-align:center}
+header h1{font-size:30px}
+header p{margin:10px 0}
+label{display:block;font-weight:bold;margin-top:8px}
+.note{font-size:13px;margin:10px 0;text-align:center}
+footer a{color:#fff}
+.btn{background:#0b7a3b;color:#fff;padding:13px 22px;border-radius:25px;text-decoration:none;font-weight:bold;display:inline-block}
+.open{background:#0b7a3b;color:#fff;padding:5px 12px;border-radius:20px;font-size:13px;font-weight:bold}
+section{padding:25px 15px;max-width:950px;margin:auto}
+h2{text-align:center;margin-bottom:20px;color:#0b3d91}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:15px}
+.card{background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.1);text-align:center;padding-bottom:18px}
+.card.popular{border:3px solid #0b3d91}
+.card img{width:100%;height:170px;object-fit:cover}
+.card h3{margin:12px 10px 5px}
+.card p{padding:0 12px}
+.badge-pop{background:#0b3d91;color:#fff;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:bold;display:inline-block;margin-top:12px}
+.price{font-size:22px;font-weight:bold;color:#0b3d91;margin:10px 0}
+.book{background:#0b7a3b;color:#fff;padding:11px 20px;border-radius:25px;text-decoration:none;display:inline-block;font-weight:bold}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;text-align:center}
+.why div{background:#fff;padding:18px;border-radius:15px}
+form{background:#fff;padding:18px;border-radius:15px}
+input,select,textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border-radius:8px;font-size:16px}
+button{background:#0b3d91;color:#fff;border:none;padding:14px;width:100%;border-radius:25px;font-size:16px;font-weight:bold}
+.map{width:100%;height:280px;border:0;border-radius:15px}
+footer{background:#111;color:#fff;text-align:center;padding:20px;padding-bottom:90px}
+/* STICKY MOBILE BUTTON */
+.sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;padding:10px;display:flex;gap:10px;box-shadow:0 -2px 10px rgba(0,0,0,.15);z-index:99}
+.sticky a{flex:1;text-align:center;padding:13px;border-radius:25px;text-decoration:none;font-weight:bold;color:#fff}
+.sticky .wa{background:#0b7a3b}
+.sticky .call{background:#0b3d91}
+@media(max-width:600px){
+header h1{font-size:26px}
+.card img{height:190px}
+}
 </style>
 </head>
 <body>
 
-<div class="top">⚡ FAST • RELIABLE • AFFORDABLE - KAKAMEGA TOWN</div>
-
 <header>
-<div class="logo">SWIFT<span> CYBER</span></div>
-<a class="call-btn" href="tel:+254101066402">📞 0101 066 402</a>
+<h1>⚡ Swift Cyber</h1>
+<p>Kakamega Town | Fast, Reliable & Affordable</p>
+<span class="open" id="status">Mon-Sat 7am-9pm, Sun 9am-6pm</span><br><br>
+<a class="btn" href="https://wa.me/254101066402?text=Hi%20Swift%20Cyber">📱 Send File To Print</a>
 </header>
 
-<section class="hero">
-<h1>All Cyber Services<br><span>In One Place</span></h1>
-<p>Printing, KRA, eCitizen, HELB, Passport, Typing & More. Send your file on WhatsApp, we print it. No queue.</p>
-<div class="hero-btns">
-<a class="btn-wa" href="https://wa.me/254101066402?text=Hi%20Swift%20Cyber%2C%20I%20want%20to%20print%20a%20document">💬 Send File to Print</a>
-<a class="btn-call" href="tel:+254101066402">📞 Call Now</a>
+<section>
+<h2>Our Services & Prices</h2>
+<div class="services">
+
+<div class="card popular">
+<img src="printing.jpg" width="800" height="600" alt="Printing and photocopy counter">
+<span class="badge-pop">🔥 MOST POPULAR</span>
+<h3>🖨️ Printing & Photocopy</h3>
+<p>Black & White / Colour, A4, A3. Fast & neat.</p>
+<p class="price">From Ksh 10</p>
+<a class="book" href="https://wa.me/254101066402?text=Hi%20Swift%2C%20I%20need%20to%20print%20a%20document">Order on WhatsApp</a>
 </div>
-<div class="badges"><span>✅ Open Today 7am - 8pm</span><span>✅ Same Day Service</span><span>✅ Kakamega Town</span></div>
+
+<div class="card">
+<img src="kra.jpg" width="800" height="600" loading="lazy" alt="Filing tax returns on a computer">
+<h3>📄 KRA Returns & PIN</h3>
+<p>KRA PIN, NIL & normal returns filed correctly.</p>
+<p class="price">From Ksh 300</p>
+<a class="book" href="https://wa.me/254101066402?text=Hi%20Swift%2C%20I%20need%20help%20with%20KRA%20PIN%20or%20returns">Book Now</a>
+</div>
+
+<div class="card">
+<img src="ecitizen.jpg" width="800" height="600" loading="lazy" alt="Using eCitizen on a computer">
+<h3>🌐 eCitizen & NTSA</h3>
+<p>Good Conduct, Passport, Driving Licence, NTSA.</p>
+<p class="price">From Ksh 200</p>
+<a class="book" href="https://wa.me/254101066402?text=Hi%20Swift%2C%20I%20need%20help%20with%20eCitizen%20or%20NTSA">Book Now</a>
+</div>
+
+<div class="card">
+<img src="helb.jpg" width="800" height="600" loading="lazy" alt="Student applying for HELB on a laptop">
+<h3>🎓 HELB & KUCCPS</h3>
+<p>HELB application, KUCCPS, scholarships & bursaries.</p>
+<p class="price">From Ksh 250</p>
+<a class="book" href="https://wa.me/254101066402?text=Hi%20Swift%2C%20I%20need%20help%20with%20HELB%20or%20KUCCPS">Book Now</a>
+</div>
+
+<div class="card">
+<img src="cv.jpg" width="800" height="600" loading="lazy" alt="Writing a CV on a computer">
+<h3>📝 CV & Online Jobs</h3>
+<p>Professional CV, Cover Letter, Job Applications.</p>
+<p class="price">From Ksh 200</p>
+<a class="book" href="https://wa.me/254101066402?text=Hi%20Swift%2C%20I%20need%20a%20CV%20or%20job%20application">Book Now</a>
+</div>
+
+<div class="card">
+<img src="passport.jpg" width="800" height="600" loading="lazy" alt="Preparing passport photos">
+<h3>📸 Passport Photos</h3>
+<p>Instant passport photos, lamination & binding.</p>
+<p class="price">From Ksh 100</p>
+<a class="book" href="https://wa.me/254101066402?text=Hi%20Swift%2C%20I%20need%20passport%20photos">Book Now</a>
+</div>
+
+</div>
+<p class="note">Ask us whether government fees are included. Swift Cyber is an independent business, not a government office.</p>
 </section>
 
-<div class="wrap">
-<h2>Our Services & Prices</h2>
-<p class="sub">Tap WhatsApp Order to order instantly. No need to come to the shop.</p>
-
-<div class="grid">
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1562408590-9c9b2b1d3d0f?w=600&q=80" alt="Printing">
-<div class="card-body"><h3>🖨️ Printing & Photocopy</h3><p>Black & White and Colour printing. A4, A3, photos, documents, assignments.</p><div class="price">From Ksh 10 / page</div><a class="order" href="https://wa.me/254101066402?text=Hi%20Swift%20Cyber%2C%20I%20want%20Printing">WhatsApp Order →</a></div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=80" alt="KRA">
-<div class="card-body"><h3>🧾 KRA Returns & PIN</h3><p>Nil returns, KRA PIN registration, KRA certificate, tax compliance.</p><div class="price">From Ksh 200</div><a class="order" href="https://wa.me/254101066402?text=Hi%20Swift%20Cyber%2C%20I%20need%20KRA%20Returns">WhatsApp Order →</a></div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=80" alt="eCitizen">
-<div class="card-body"><h3>🇰🇪 eCitizen Services</h3><p>Good Conduct, Birth Certificate, Passport application, Driving Licence, Business Registration.</p><div class="price">From Ksh 200</div><a class="order" href="https://wa.me/254101066402?text=Hi%20Swift%20Cyber%2C%20I%20need%20eCitizen%20Services">WhatsApp Order →</a></div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&q=80" alt="HELB">
-<div class="card-body"><h3>🎓 HELB & KUCCPS</h3><p>HELB loan application, HELB compliance, KUCCPS placement, university applications.</p><div class="price">From Ksh 200</div><a class="order" href="https://wa.me/254101066402?text=Hi%20Swift%20Cyber%2C%20I%20need%20HELB%20help">WhatsApp Order →</a></div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=600&q=80" alt="Typing">
-<div class="card-body"><h3>⌨️ Typing & CVs</h3><p>Professional CVs, cover letters, assignments, proposals, business plans, typing.</p><div class="price">From Ksh 100 / page</div><a class="order" href="https://wa.me/254101066402?text=Hi%20Swift%20Cyber%2C%20I%20need%20Typing%20or%20CV">WhatsApp Order →</a></div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1603484477859-abe6a8e0d1eb?w=600&q=80" alt="Laminating">
-<div class="card-body"><h3>🪪 Laminating & Binding</h3><p>Laminating certificates, ID, binding, scanning, emailing, passport photos.</p><div class="price">From Ksh 50</div><a class="order" href="https://wa.me/254101066402?text=Hi%20Swift%20Cyber%2C%20I%20need%20Laminating">WhatsApp Order →</a></div>
-</div>
-
-</div>
-
-<div class="price-box">
-<h2>Quick Price List</h2>
-<table>
-<tr><td>Printing B/W - A4</td><td>Ksh 10</td></tr>
-<tr><td>Printing Colour - A4</td><td>Ksh 30</td></tr>
-<tr><td>Photocopy</td><td>Ksh 5</td></tr>
-<tr><td>KRA Nil Return</td><td>Ksh 200</td></tr>
-<tr><td>eCitizen Services</td><td>Ksh 200</td></tr>
-<tr><td>HELB Application</td><td>Ksh 300</td></tr>
-<tr><td>Typing / Page</td><td>Ksh 100</td></tr>
-<tr><td>Laminating</td><td>Ksh 50</td></tr>
-<tr><td>Passport Photo</td><td>Ksh 200</td></tr>
-</table>
-</div>
-
-<div class="why">
+<section>
 <h2>Why Choose Swift Cyber?</h2>
-<ul>
-<li>⚡ Very Fast - Most jobs done in 10 minutes</li>
-<li>💰 Fair Prices - No hidden charges</li>
-<li>📱 Order on WhatsApp - Send file, we print</li>
-<li>🔒 Safe & Private - Your documents are safe</li>
-<li>📍 In Kakamega Town - Easy to find</li>
-</ul>
+<div class="why">
+<div><h3>⚡ Fast</h3><p>Done in minutes, not hours.</p></div>
+<div><h3>💰 Fair Prices</h3><p>No hidden charges.</p></div>
+<div><h3>✅ Reliable</h3><p>We double-check all applications.</p></div>
 </div>
+</section>
 
-<div class="hours">
-<h2>⏰ Opening Hours</h2>
-Monday - Friday: 7:00 AM - 8:00 PM<br>
-Saturday: 8:00 AM - 7:00 PM<br>
-Sunday: 10:00 AM - 4:00 PM<br><br>
-📞 <b>0101 066 402</b><br>
-📍 Kakamega Town, Opposite Main Stage
-</div>
+<section>
+<h2>Find Us - Kakamega Town</h2>
+<iframe class="map" title="Map of Kakamega Town" loading="lazy" src="https://maps.google.com/maps?q=Kakamega%20Town&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
+<p style="text-align:center;margin-top:10px">📍 Kakamega Town, Opposite Main Stage | 🕒 Mon-Sat: 7am-9pm, Sun: 9am-6pm</p>
+</section>
 
-<div class="visit">
-<h2>Visit Us Today</h2>
-<p>We are in Kakamega Town. Tap below for directions.</p>
-<a href="https://maps.google.com/?q=Kakamega+Town">📍 Get Directions on Google Maps</a>
-</div>
-
-</div>
+<section>
+<h2>Send File / Book Service</h2>
+<form onsubmit="bookNow(event)">
+<label for="name">Your name</label>
+<input type="text" id="name" placeholder="Your Name" required>
+<label for="phone">Your phone number</label>
+<input type="tel" id="phone" placeholder="Your Phone" required>
+<label for="service">Service</label>
+<select id="service">
+<option>Printing & Photocopy - From Ksh 10</option>
+<option>KRA Returns - From Ksh 300</option>
+<option>eCitizen & NTSA - From Ksh 200</option>
+<option>HELB & KUCCPS - From Ksh 250</option>
+<option>CV & Jobs - From Ksh 200</option>
+<option>Passport Photos - From Ksh 100</option>
+</select>
+<label for="msg">Details</label>
+<textarea id="msg" placeholder="Describe what you want..."></textarea>
+<p class="note">Never type passwords or PINs here. Attach files in WhatsApp after the chat opens.</p>
+<button type="submit">Send on WhatsApp</button>
+</form>
+</section>
 
 <footer>
-<b style="color:#fff;font-size:16px">SWIFT CYBER - KAKAMEGA</b><br>
-Call / WhatsApp: 0101 066 402<br>
-Website by <a href="https://luswaclinton.online">luswa</a><br>
-© 2026 Swift Cyber. All Rights Reserved.
+<p>📍 Kakamega Town</p>
+<p>📞 0101066402</p>
+<p>© 2026 Swift Cyber - Designed by <a href="https://luswaclinton.online">Luswa</a></p>
 </footer>
 
-<a class="sticky" href="https://wa.me/254101066402?text=Hi%20Swift%20Cyber%2C%20I%20want%20a%20service">💬 WhatsApp Us Now - 0101 066 402</a>
+<div class="sticky">
+<a class="wa" href="https://wa.me/254101066402?text=Hi%20Swift%20Cyber">WhatsApp Us</a>
+<a class="call" href="tel:+254101066402">Call Now</a>
+</div>
 
+<script>
+function showStatus(){
+const t=new Date(Date.now()+3*3600000); // Kenya is UTC+3
+const d=t.getUTCDay(), hr=t.getUTCHours();
+const open=d===0?9:7, close=d===0?18:21;
+const el=document.getElementById('status');
+const isOpen=hr>=open&&hr<close;
+el.textContent=(isOpen?'● Open now':'Closed now')+' · Today '+(d===0?'9am-6pm':'7am-9pm');
+el.style.background=isOpen?'#0b7a3b':'#8a1c1c';
+}
+showStatus();
+setInterval(showStatus,60000);
+function bookNow(e){
+e.preventDefault();
+let n=document.getElementById('name').value;
+let p=document.getElementById('phone').value;
+let s=document.getElementById('service').value;
+let m=document.getElementById('msg').value;
+window.open(`https://wa.me/254101066402?text=${encodeURIComponent(`Hi Swift Cyber, I'm ${n}. I want ${s}. Details: ${m}. My phone: ${p}`)}`);
+}
+</script>
 </body>
 </html>
